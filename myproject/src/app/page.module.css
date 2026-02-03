@@ -1,0 +1,9 @@
+.title {
+  font-size: 2.5rem;
+  color: #2563eb;
+}
+
+.image {
+  border-radius: 50%;
+  margin: 20px 0;
+}
